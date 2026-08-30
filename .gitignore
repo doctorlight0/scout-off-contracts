@@ -3,9 +3,7 @@ target/
 Cargo.lock
 
 # Environment secrets — never commit these
-.env
 .env.contracts
-.env.local
 
 # Migration state exports (may contain player PII) — never commit these
 migration-export/
@@ -19,7 +17,6 @@ migration-export/
 Thumbs.db
 
 # Editor
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -76,3 +73,7 @@ pnpm-lock.yaml
 # Calibration artifacts (local only)
 calibration-report.json
 budget-drift.json
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
